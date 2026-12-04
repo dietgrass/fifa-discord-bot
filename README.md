@@ -14,7 +14,7 @@ Screenshots from when the bot was running (July 2025):
 ![Club profile command](screenshots/club-command.png)
 *`/club barcelona` returns country, market value, squad size, and stadium as an embed.*
 
-![Current Rumors command](screenshots/club-command.png)
+![Current Rumors command](screenshots/rumors-command.png)
 *`/rumors` returns a live list of current transfer rumors as an embed.*
 
 ![Welcome message](screenshots/welcome-command.png)
